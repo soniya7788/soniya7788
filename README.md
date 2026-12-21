@@ -47,7 +47,7 @@ My journey started with Java and gradually expanded into backend development, fr
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,eclipse,postman" />
 </p>
 
-**Also familiar with:** JSP, Servlets, JDBC, Hibernate, REST APIs, Maven, Axios, DBMS, OOP, and SQL.
+**Also :** JSP, Servlets, JDBC, Hibernate, REST APIs, Maven, Axios, DBMS, OOP, and SQL.
 
 ---
 
